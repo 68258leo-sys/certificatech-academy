@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CertificaTech Academy</title>
+
+  <!-- Bootstrap, Iconos y Animaciones -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" rel="stylesheet">
+
+  <!-- Estilos Propios -->
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-light fixed-top bg-white shadow-sm border-bottom">
+    <div class="container">
+      <a class="navbar-brand" href="#home">
+        <img src="imagenes/logo1.png" alt="CertificaTech Academy" height="60" class="d-inline-block align-text-top">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+              aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link text-primary fw-semibold" href="#home">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link text-primary fw-semibold" href="#about">Acerca de</a></li>
+          <li class="nav-item"><a class="nav-link text-primary fw-semibold" href="#services">Cursos</a></li>
+          <li class="nav-item"><a class="nav-link text-primary fw-semibold" href="#contact">Contacto</a></li>
+        </ul>
+        <a href="#cta" class="btn btn-primary ms-lg-3 fw-semibold rounded-pill px-4">Regístrate</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="home" class="hero d-flex align-items-center">
+    <div class="container text-center animate__animated animate__fadeIn">
+      <h1>CertificaTech Academy: Tu Puerta a la Informática</h1>
+      <p>Certificaciones accesibles en ciberseguridad, nube y programación. Únete a la transformación digital.</p>
+      <a href="#cta" class="btn btn-primary btn-lg mt-3">Regístrate Ahora</a>
+    </div>
+  </section>
+
+  <!-- BENEFICIOS -->
+  <section id="benefits" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">Beneficios de CertificaTech</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100">
+            <img src="imagenes/precios_accesibles.png" class="card-img-top" alt="Precios accesibles">
+            <div class="card-body">
+              <h5 class="card-title">Precios Accesibles</h5>
+              <p>Cursos desde <strong>$200</strong> hasta <strong>$900 MXN</strong>, con opciones gratuitas introductorias.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100">
+            <img src="imagenes/certificate.png" class="card-img-top" alt="Certificaciones reconocidas">
+            <div class="card-body">
+              <h5 class="card-title">Certificaciones Reconocidas</h5>
+              <p>CompTIA Security+, AWS Certified y más, validadas en español y aplicables a nivel internacional.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100">
+            <img src="imagenes/aprendizaje.png" class="card-img-top" alt="Aprendizaje interactivo">
+            <div class="card-body">
+              <h5 class="card-title">Aprendizaje Interactivo</h5>
+              <p>Simuladores prácticos e IA adaptativa para un aprendizaje efectivo y personalizado.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ÁREAS MÁS ATRACTIVAS -->
+<!-- CARRUSEL -->
+<section class="py-4 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-4">Áreas Más Atractivas</h2>
+    <div id="carouselExample" class="carousel slide" data-bs-ride="false">
+      <div class="carousel-inner text-center">
+
+        <div class="carousel-item active">
+          <img src="imagenes/programacion.png" class="area-img-small rounded shadow" alt="Programación" onclick="nextSlide()">
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Programación</h5>
+            <p>Cursos en Python y Java.</p>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <img src="imagenes/ciberseguridad.png" class="area-img-small rounded shadow" alt="Ciberseguridad" onclick="nextSlide()">
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Ciberseguridad</h5>
+            <p>CompTIA Security+ y más.</p>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <img src="imagenes/computacion_en_la_nube.png" class="area-img-small rounded shadow" alt="Nube" onclick="nextSlide()">
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Computación en la Nube</h5>
+            <p>AWS Certified Cloud Practitioner.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  function nextSlide() {
+    const carousel = new bootstrap.Carousel(document.querySelector('#carouselExample'));
+    carousel.next();
+  }
+</script>
+     
+
+  <!-- CTA -->
+  <section id="cta" class="py-5 text-center text-light" style="background: linear-gradient(90deg,#1E3A8A,#3B82F6);">
+    <div class="container">
+      <h2>Regístrate para un Curso Gratuito</h2>
+      <form action="#">
+        <div class="row justify-content-center">
+          <div class="col-md-6">
+            <input type="text" class="form-control mb-3" placeholder="Nombre" required>
+            <input type="email" class="form-control mb-3" placeholder="Correo Electrónico" required>
+            <button class="btn btn-light w-100">Enviar</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ACERCA DE -->
+  <section id="about" class="py-5">
+    <div class="container">
+      <h1 class="mb-3 text-center">Acerca de <span class="text-royal">CertificaTech Academy</span></h1>
+      <p class="lead text-center">
+        Academia en línea especializada en certificaciones y cursos de informática: ciberseguridad, computación en la nube, programación e inteligencia artificial.
+      </p>
+
+      <div class="row align-items-center g-4 mt-4">
+        <div class="col-md-6">
+          <h2>Misión</h2>
+          <p>Ofrecer educación digital de alta calidad, accesible y actualizada, para fomentar el crecimiento profesional y la innovación.</p>
+          <h2 class="mt-4">Visión</h2>
+          <p>Ser la academia líder en Latinoamérica en certificaciones IT para 2030, destacando por accesibilidad e impacto social.</p>
+        </div>
+        <div class="col-md-6 text-center">
+          <img src="imagenes/equipo_de_trabajo.png" alt="Equipo trabajando" class="img-fluid rounded shadow about-img">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section id="services" class="py-5 bg-light">
+    <div class="container">
+      <h1 class="text-center mb-4">Nuestros Cursos y Certificaciones</h1>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100">
+            <img src="imagenes/python.png" class="card-img-top" alt="Programación">
+            <div class="card-body">
+              <h5>Programación (Python / Java)</h5>
+              <p>Curso práctico para principiantes y avanzados. Incluye proyectos y certificado.</p>
+              <p class="fw-semibold text-royal">Precio: $400 – $800 MXN</p>
+              <button class="btn btn-primary w-100" data-bs-toggle="modal" data-bs-target="#modalProg">Más Información</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100">
+            <img src="imagenes/seguridad_digital.png" class="card-img-top" alt="Ciberseguridad">
+            <div class="card-body">
+              <h5>Ciberseguridad (CompTIA Security+)</h5>
+              <p>Aprende a proteger sistemas ante amenazas reales. Simuladores prácticos incluidos.</p>
+              <p class="fw-semibold text-royal">Precio: $600 – $1,000 MXN</p>
+              <button class="btn btn-primary w-100" data-bs-toggle="modal" data-bs-target="#modalCyber">Más Información</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100">
+            <img src="imagenes/seguridad_en_la_nube.png" class="card-img-top" alt="Nube">
+            <div class="card-body">
+              <h5>Computación en la Nube (AWS)</h5>
+              <p>Prepárate para certificaciones AWS con proyectos reales y laboratorios en línea.</p>
+              <p class="fw-semibold text-royal">Precio: $500 – $900 MXN</p>
+              <button class="btn btn-primary w-100" data-bs-toggle="modal" data-bs-target="#modalCloud">Más Información</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODALES -->
+    <div class="modal fade" id="modalProg" tabindex="-1">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content p-4">
+          <h5 class="text-royal fw-bold">Detalles del Curso de Programación</h5>
+          <p>Duración: 1 a 3 meses. Incluye tres proyectos reales, asesorías en vivo y certificado digital oficial.</p>
+          <p>Precio: <strong>$400 – $800 MXN</strong></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade" id="modalCyber" tabindex="-1">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content p-4">
+          <h5 class="text-royal fw-bold">Detalles del Curso de Ciberseguridad</h5>
+          <p>Duración: 2 a 4 meses. Incluye simuladores de ataques reales, ejercicios prácticos y mentoría personalizada.</p>
+          <p>Precio: <strong>$600 – $1,000 MXN</strong></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade" id="modalCloud" tabindex="-1">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content p-4">
+          <h5 class="text-royal fw-bold">Detalles del Curso de Computación en la Nube</h5>
+          <p>Duración: 1 a 2 meses. Laboratorios en AWS, proyectos reales y preparación para certificación.</p>
+          <p>Precio: <strong>$500 – $900 MXN</strong></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contact" class="py-5">
+    <div class="container">
+      <h1 class="text-center mb-4">Contacto</h1>
+      <div class="row g-4 align-items-center">
+        <!-- INFORMACIÓN DE CONTACTO A LA IZQUIERDA -->
+        <div class="col-md-6">
+          <h5>Información de contacto</h5>
+          <p><i class="bi bi-geo-alt me-2"></i>León, Guanajuato, México</p>
+          <p><i class="bi bi-telephone me-2"></i>+52 477 191 5352</p>
+          <p><i class="bi bi-envelope me-2"></i>info@certificatech.com</p>
+          <img src="imagenes/ubicacion.png" alt="Mapa" class="img-fluid rounded shadow contact-img mt-3">
+        </div>
+
+        <!-- FORMULARIO A LA DERECHA -->
+        <div class="col-md-6">
+          <form action="#" method="post">
+            <input type="text" class="form-control mb-3" placeholder="Nombre" required>
+            <input type="email" class="form-control mb-3" placeholder="Correo Electrónico" required>
+            <input type="text" class="form-control mb-3" placeholder="Asunto" required>
+            <textarea class="form-control mb-3" rows="5" placeholder="Mensaje" required></textarea>
+            <button type="submit" class="btn btn-primary">Enviar</button>
+            <a href="#" class="btn whatsapp-btn ms-2"><i class="bi bi-whatsapp me-1"></i>WhatsApp</a>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer text-center">
+    <div class="container">
+      <p>&copy; 2025 CertificaTech Academy S.A. de C.V. León, Gto. Todos los derechos reservados.</p>
+      <div class="mt-2">
+        <a href="#"><i class="bi bi-facebook"></i></a>
+        <a href="#"><i class="bi bi-twitter"></i></a>
+        <a href="#"><i class="bi bi-linkedin"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
